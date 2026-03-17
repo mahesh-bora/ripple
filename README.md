@@ -97,8 +97,6 @@ flutter pub get
 flutter run
 ```
 
-> ⚠️ **Important**: You need two physical Android devices to test peer discovery and messaging. BLE scanning and advertising do not work on emulators.
-
 ### Permissions
 
 The app will request the following on first launch:
